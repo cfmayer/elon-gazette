@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-11-25T09:08:00-05:00</updated>
+  <updated>2026-11-26T09:26:27-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Thursday, November 26, 2026: Two SpaceX shares for every American child, and a license for a million satellites</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-11-26/"/>
+    <link rel="enclosure" type="application/pdf" length="646425" href="https://cfmayer.github.io/elon-gazette/issues/2026-11-26/elon-gazette-2026-11-26.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-11-26/</id>
+    <published>2026-11-26T08:00:00-05:00</published>
+    <updated>2026-11-26T09:26:27-05:00</updated>
+    <summary type="html">&lt;p&gt;SpaceX said on Wednesday it will give one newly issued share to every active Trump Account, the federal savings accounts for children, and Elon Musk said he will match it from his own stake. &quot;Every child in America will receive two SpaceX shares, one from the company and one from me personally,&quot; he posted that night, adding hours later that the company&#x27;s share goes out next month and his own after his lockup ends in June. The same day the Federal Communications Commission (FCC) authorized Starmind, a SpaceX constellation of up to 1 million satellites that would work as data centers in orbit, and SpaceX pressed its case for a $50 billion supercomputing campus in Arizona that Musk calls Colossus 3. Musk also confirmed a report that he backed Jensen Huang&#x27;s return to Nvidia and praised Google&#x27;s Gemini Neon model.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Wednesday, November 25, 2026: SpaceX gives up $738 million in broadband grants, and Musk sums it up in one word</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-11-25/"/>
