@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-11-27T09:05:36-05:00</updated>
+  <updated>2026-11-30T09:23:14-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Monday, November 30, 2026: A merger report, a &quot;fiction award&quot; and a gigawatt for Colossus 2</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-11-30/"/>
+    <link rel="enclosure" type="application/pdf" length="1151512" href="https://cfmayer.github.io/elon-gazette/issues/2026-11-30/elon-gazette-2026-11-30.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-11-30/</id>
+    <published>2026-11-30T08:00:00-05:00</published>
+    <updated>2026-11-30T09:23:14-05:00</updated>
+    <summary type="html">&lt;p&gt;SpaceX and Tesla are close to agreeing an all-stock merger, The Wall Street Journal reported Sunday, according to &lt;a href=&quot;https://www.investing.com/news/stock-market-news/spacex-and-tesla-near-allstock-merger-deal-wsj-reports-5054864&quot;&gt;Investing.com&lt;/a&gt;; neither company has announced one. Over the long weekend Elon Musk said the Washington Post &quot;should get a fiction award&quot; for a report that Iran used Starlink against US forces, which SpaceX called &quot;patently false.&quot; He said Colossus 2 is being connected to the Tennessee Valley Authority grid for &quot;almost a gigawatt of additional power,&quot; told Grok Bot users that &quot;we can&#x27;t scale a negative gross margin business,&quot; backed Demis Hassabis&#x27;s idea of a &quot;hall monitor&quot; AI, and said point-to-drive is coming to FSD v15 &quot;in a week or two.&quot;&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, November 27, 2026: A SpaceX share for every American child, every year</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-11-27/"/>
