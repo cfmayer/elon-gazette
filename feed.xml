@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-01T09:12:38-05:00</updated>
+  <updated>2026-12-02T09:11:58-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Wednesday, December 2, 2026: Cybercab gets a Miami date as Tesla&#x27;s annual meeting nears</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-02/"/>
+    <link rel="enclosure" type="application/pdf" length="842404" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-02/elon-gazette-2026-12-02.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-02/</id>
+    <published>2026-12-02T08:00:00-05:00</published>
+    <updated>2026-12-02T09:11:58-05:00</updated>
+    <summary type="html">&lt;p&gt;Tesla&#x27;s Robotaxi account posted &quot;12/10&quot; on Tuesday night, the date public Cybercab rides begin in Miami, and Elon Musk shared the teaser minutes later. He said the next FSD v15 release will &quot;hopefully&quot; come this weekend, congratulated Fremont on its 4 millionth car and played Diablo IV with Groktimus, a computer-use model from SpaceX and Tesla AI teams. Tesla&#x27;s annual meeting is Thursday afternoon in Austin, with Musk up for re-election as a director.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Tuesday, December 1, 2026: &quot;The most economically compelling place to put compute will be space&quot;</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-01/"/>
