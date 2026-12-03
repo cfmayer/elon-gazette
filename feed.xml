@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-02T09:11:58-05:00</updated>
+  <updated>2026-12-03T09:20:51-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Thursday, December 3, 2026: Musk urges a cryptography upgrade as Tesla&#x27;s annual meeting arrives</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-03/"/>
+    <link rel="enclosure" type="application/pdf" length="1483244" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-03/elon-gazette-2026-12-03.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-03/</id>
+    <published>2026-12-03T08:00:00-05:00</published>
+    <updated>2026-12-03T09:20:51-05:00</updated>
+    <summary type="html">&lt;p&gt;Elon Musk told followers early Thursday to &quot;upgrade your cryptography,&quot; sharing a National Security Agency advisory on post-quantum encryption, and said he had missed a request to add SpaceX to an industry statement on the subject. He promised Robotaxi highway rides &quot;coming soon&quot; after Tesla said its fleet had passed 10 million autonomous miles, and said the first Neuralink Blindsight implant is &quot;coming soon.&quot; Tesla shareholders meet this afternoon in Austin, with Musk up for re-election as a director.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Wednesday, December 2, 2026: Cybercab gets a Miami date as Tesla&#x27;s annual meeting nears</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-02/"/>
