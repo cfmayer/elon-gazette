@@ -5,10 +5,28 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-04T08:59:37-05:00</updated>
+  <updated>2026-12-08T09:17:47-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Tuesday, December 8, 2026: &quot;Starship launches from Cape Canaveral for the first time next month&quot;</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-08/"/>
+    <link rel="enclosure" type="application/pdf" length="457116" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-08/elon-gazette-2026-12-08.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-08/</id>
+    <published>2026-12-08T08:00:00-05:00</published>
+    <updated>2026-12-08T09:17:47-05:00</updated>
+    <summary type="html">&lt;p&gt;Elon Musk said on Monday that Starship&#x27;s first Florida launch will come next month, hours after SpaceX said the first Super Heavy booster bound for the Space Coast was preparing to leave Texas by barge. Tesla shares fell 10.4% the same day after the end of the Tesla–SpaceX merger talks, &lt;a href=&quot;https://www.tipranks.com/news/tesla-stock-tsla-sinks-10-after-spacex-merger-termination-heres-what-top-analysts-see-next&quot;&gt;TipRanks&lt;/a&gt; reported, and Musk joked about it. He also cheered a Tesla that waited for a parking spot and predicted &quot;universal epic income&quot; within five to 10 years.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Monday, December 7, 2026: Tesla and SpaceX call off merger talks as Musk talks up compute and the singularity</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-07/"/>
+    <link rel="enclosure" type="application/pdf" length="118962" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-07/elon-gazette-2026-12-07.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-07/</id>
+    <published>2026-12-07T08:00:00-05:00</published>
+    <updated>2026-12-08T09:17:47-05:00</updated>
+    <summary type="html">&lt;p&gt;Tesla and SpaceX, the two largest companies Elon Musk runs, said early Monday that they have ended talks on combining. The parties &quot;were unable to reach agreement on terms, including valuation,&quot; Tesla said in an &lt;a href=&quot;https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/0001628280-26-077532-index.htm&quot;&gt;8-K filing&lt;/a&gt;, and SpaceX said in &lt;a href=&quot;https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/0001628280-26-077534-index.htm&quot;&gt;its own&lt;/a&gt; that it will pursue its &quot;stand-alone strategy and mission.&quot; Tesla shares fell 8.7% in extended trading, &lt;a href=&quot;https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html&quot;&gt;CNBC&lt;/a&gt; reported. Musk had not posted about the decision by early Monday. Over the weekend he toured SpaceX&#x27;s Colossus data centers, said GPU rental offers were &quot;eye-wateringly high,&quot; and told Tim Pool in an interview, &quot;We&#x27;re in the singularity.&quot;&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, December 4, 2026: Re-elected to Tesla&#x27;s board, Musk says Optimus will be most of its revenue</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-04/"/>
