@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-08T09:17:47-05:00</updated>
+  <updated>2026-12-09T09:20:43-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Wednesday, December 9, 2026: &quot;I met with Obama in 2015 to request that there be a safety regulatory agency for AI&quot;</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-09/"/>
+    <link rel="enclosure" type="application/pdf" length="958920" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-09/elon-gazette-2026-12-09.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-09/</id>
+    <published>2026-12-09T08:00:00-05:00</published>
+    <updated>2026-12-09T09:20:43-05:00</updated>
+    <summary type="html">&lt;p&gt;Elon Musk said on Tuesday that he had asked Barack Obama for a federal AI safety regulator in 2015, after the former president recalled the meeting in a clip from his interview on The Ezra Klein Show, which airs Wednesday. Musk also explained what he means by &quot;universal epic income,&quot; said Tesla and SpaceX are each building toward 100 gigawatts a year of solar production, urged parents to claim children&#x27;s accounts that will receive SpaceX shares, and called Tesla&#x27;s holiday software release &quot;a lot of fun.&quot;&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Tuesday, December 8, 2026: &quot;Starship launches from Cape Canaveral for the first time next month&quot;</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-08/"/>
