@@ -5,10 +5,28 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-09T09:20:43-05:00</updated>
+  <updated>2026-12-11T09:13:45-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Friday, December 11, 2026: &quot;Tesla has superhuman vision&quot;</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-11/"/>
+    <link rel="enclosure" type="application/pdf" length="430313" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-11/elon-gazette-2026-12-11.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-11/</id>
+    <published>2026-12-11T08:00:00-05:00</published>
+    <updated>2026-12-11T09:13:45-05:00</updated>
+    <summary type="html">&lt;p&gt;Elon Musk spent the hours after Cybercab&#x27;s Miami debut promoting Tesla&#x27;s newest Full Self-Driving (FSD) software, writing early Friday that &quot;Tesla has superhuman vision&quot; over a driver&#x27;s video of the system in thick fog, and calling its new Reality view &quot;awesome.&quot; He flagged the $5 launch fare for Miami Cybercab rides, told a critic he was &quot;just stating facts&quot; about AI financing, and cheered SpaceX President Gwynne Shotwell as her gift of SpaceX shares began reaching children&#x27;s Trump Accounts.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Thursday, December 10, 2026: &quot;There is little hope for those companies who are neither investment grade nor have other major sources of income&quot;</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-10/"/>
+    <link rel="enclosure" type="application/pdf" length="279276" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-10/elon-gazette-2026-12-10.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-10/</id>
+    <published>2026-12-10T08:00:00-05:00</published>
+    <updated>2026-12-10T09:26:34-05:00</updated>
+    <summary type="html">&lt;p&gt;Elon Musk warned early Thursday that if even Meta struggles to borrow for data centers, weaker companies have &quot;little hope&quot; of financing their AI buildouts, and answered &quot;Already here&quot; when asked whether a debt crisis was coming. Since Wednesday morning he has also said Tesla works hard to make sure its Robotaxi does not run over pets, hours before Cybercab rides open to the public in Miami, thanked a German minister for backing Full Self-Driving (FSD) in Europe and shared Ashlee Vance&#x27;s new Neuralink documentary.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Wednesday, December 9, 2026: &quot;I met with Obama in 2015 to request that there be a safety regulatory agency for AI&quot;</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-09/"/>
