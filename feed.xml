@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-11T09:13:45-05:00</updated>
+  <updated>2026-12-14T10:51:46-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Monday, December 14, 2026: &quot;Tesla Christmas/Holiday Update&quot;</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-14/"/>
+    <link rel="enclosure" type="application/pdf" length="832086" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-14/elon-gazette-2026-12-14.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-14/</id>
+    <published>2026-12-14T08:00:00-05:00</published>
+    <updated>2026-12-14T10:51:46-05:00</updated>
+    <summary type="html">&lt;p&gt;Elon Musk spent the weekend promoting Tesla&#x27;s 2026 Holiday Update, which began reaching cars with FSD v15.1.1 on Sunday evening and puts Grok Bots in the dashboard. &quot;Access your Grok Bots from your Tesla!&quot; he &lt;a aria-label=&quot;posted: @elonmusk on X&quot; href=&quot;https://x.com/elonmusk/status/2132311336210035130&quot;&gt;posted&lt;/a&gt; at 10:06 p.m. EST Sunday, and he called the Cybercab &quot;just an extreme optimization of fully-loaded cost per mile.&quot;&lt;/p&gt;&lt;p&gt;On the SpaceX side he called Booster 23 the &quot;most powerful vehicle of any kind ever made by humans&quot; after its static fire, marked the first Super Heavy&#x27;s arrival in Florida and pitched the new Starlink Mini 2. He said agents &quot;will use 1000X more tokens than humans within 2 to 3 years,&quot; and cheered The Boring Company&#x27;s eighth Las Vegas tunnel.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, December 11, 2026: &quot;Tesla has superhuman vision&quot;</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-11/"/>
