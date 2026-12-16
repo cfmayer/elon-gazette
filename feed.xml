@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-15T09:07:31-05:00</updated>
+  <updated>2026-12-16T09:05:23-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Wednesday, December 16, 2026: &quot;Thank you to the European Union member countries&quot;</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-16/"/>
+    <link rel="enclosure" type="application/pdf" length="471626" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-16/elon-gazette-2026-12-16.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-16/</id>
+    <published>2026-12-16T08:00:00-05:00</published>
+    <updated>2026-12-16T09:05:23-05:00</updated>
+    <summary type="html">&lt;p&gt;Elon Musk spent Tuesday thanking Europe and looking ahead to Britain. He credited EU member states that &quot;voted overwhelmingly&quot; to approve Tesla&#x27;s supervised driver-assistance system and the Tesla team behind it, then said the system would &quot;probably&quot; be approved in the United Kingdom by early March. He also promised to fix two problems a well-known space YouTuber found when his father tried the latest software.&lt;/p&gt;&lt;p&gt;On SpaceX, Musk said he hopes to start putting company shares into children&#x27;s Trump Accounts &quot;this week,&quot; and the Federal Aviation Administration (FAA) published the license that clears Starship Flight 16 for Sunday. He spent the evening on electricity, calling power generation &quot;a good proxy for industrial might&quot; and predicting that solar will pass coal in China in three or four years.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Tuesday, December 15, 2026: &quot;A massive power efficiency win for electric vehicles&quot;</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-15/"/>
