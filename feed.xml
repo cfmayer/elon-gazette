@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-16T09:05:23-05:00</updated>
+  <updated>2026-12-17T10:50:45-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Thursday, December 17, 2026: &quot;Not true&quot;</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-17/"/>
+    <link rel="enclosure" type="application/pdf" length="399219" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-17/elon-gazette-2026-12-17.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-17/</id>
+    <published>2026-12-17T08:00:00-05:00</published>
+    <updated>2026-12-17T10:50:45-05:00</updated>
+    <summary type="html">&lt;p&gt;Elon Musk spent Wednesday night knocking down one SpaceX story and pushing another. He called a Reuters report that SpaceX is designing its own AI chip with Broadcom &quot;not true,&quot; and two hours later said the Treasury would &quot;most likely&quot; start putting SpaceX shares into children&#x27;s Trump Accounts on Tuesday, after the company announced that Goldman Sachs had waived part of his lockup so he can give shares of his own.&lt;/p&gt;&lt;p&gt;Earlier he argued that software agents will push demand for communications bandwidth up more than a thousandfold, which &quot;bodes well for Starlink,&quot; promoted new Grok Bot features and the redesigned X app, and told a story about the lunch, around 2009, at which Charlie Munger spent the meal explaining why Tesla would fail. He also shared two pieces on Neuralink patients living with ALS.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Wednesday, December 16, 2026: &quot;Thank you to the European Union member countries&quot;</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-16/"/>
