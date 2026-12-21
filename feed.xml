@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-18T11:20:14-05:00</updated>
+  <updated>2026-12-21T12:07:17-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Monday, December 21, 2026: Starship slips to Monday, and Musk explains Grok Bot&#x27;s limits</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-21/"/>
+    <link rel="enclosure" type="application/pdf" length="777933" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-21/elon-gazette-2026-12-21.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-21/</id>
+    <published>2026-12-21T08:00:00-05:00</published>
+    <updated>2026-12-21T12:07:17-05:00</updated>
+    <summary type="html">&lt;p&gt;SpaceX postponed Starship&#x27;s 16th flight on Sunday after a leak in the ground-side propellant loading system at Starbase, and Elon Musk said &quot;questionable weather, some ships too close to flight path and launchpad glitches&quot; made it &quot;prudent to push the date.&quot; The next attempt is set for Monday, with a window opening at 4:00 p.m. EST, and the flight aims to catch both the booster and the ship.&lt;/p&gt;&lt;p&gt;Over the weekend Musk also answered complaints about Grok Bot usage limits: either revenue &quot;must be at least break even or the user must allow Grok to train on the data,&quot; he wrote Saturday, and on Sunday he said training in this case &quot;actually just means being able to figure what to fix when Bot makes mistakes.&quot; He said X will take engagement metrics out of its main feed, backed SpaceX&#x27;s offer to serve broadband-subsidy households without taxpayer money, and predicted that used Model S and Model X cars with AI4 hardware will eventually sell for more than they cost new.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, December 18, 2026: Grok&#x27;s road map to Christmas Eve</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-18/"/>
