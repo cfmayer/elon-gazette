@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-21T12:07:17-05:00</updated>
+  <updated>2026-12-22T08:59:37-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Tuesday, December 22, 2026: Starship catches its booster, and SpaceX shares reach millions of children</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-22/"/>
+    <link rel="enclosure" type="application/pdf" length="931148" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-22/elon-gazette-2026-12-22.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-22/</id>
+    <published>2026-12-22T08:00:00-05:00</published>
+    <updated>2026-12-22T08:59:37-05:00</updated>
+    <summary type="html">&lt;p&gt;Starship flew its 16th flight on Monday afternoon, a day after Sunday&#x27;s scrub, and the launch tower at Starbase caught Super Heavy Booster 23 about six and a half minutes after liftoff. It was the first catch of a third-generation booster. &quot;We caught the Booster!!&quot; Elon Musk wrote at 4:24 p.m. EST. Ship 43 went on to orbit and deployed 24 Starlink V3 satellites, and it is due back for its own catch attempt Tuesday afternoon.&lt;/p&gt;&lt;p&gt;Earlier Monday, SpaceX shares donated by Musk and SpaceX landed in children&#x27;s Trump Accounts: two shares in more than 9 million claimed accounts, according to the program. Musk said each newly signed-up child will receive two shares every month, and offered to fix any problems with delivery. Overnight he said the 1.8-trillion-parameter looped Grok model finishes training this week, and that rising Starship payload and Starlink bandwidth will bring about 100 terabits of capacity per flight in 2028.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Monday, December 21, 2026: Starship slips to Monday, and Musk explains Grok Bot&#x27;s limits</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-21/"/>
