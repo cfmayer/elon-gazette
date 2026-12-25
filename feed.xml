@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-22T08:59:37-05:00</updated>
+  <updated>2026-12-25T08:27:22-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Wednesday, December 23, 2026: Starship comes home whole, and Blindsight waits on the FDA</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-23/"/>
+    <link rel="enclosure" type="application/pdf" length="1203957" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-23/elon-gazette-2026-12-23.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-23/</id>
+    <published>2026-12-23T08:00:00-05:00</published>
+    <updated>2026-12-25T08:27:22-05:00</updated>
+    <summary type="html">&lt;p&gt;The launch tower at Starbase caught Starship&#x27;s upper stage Tuesday afternoon, a day after it caught the booster from the same flight. It was the first time every part of an orbital rocket has been recovered. &quot;Both ship and booster are in good shape and will be reflown,&quot; Elon Musk wrote at 3:02 p.m. EST. He credited &quot;24 years of incredibly hard work by an amazing team.&quot;&lt;/p&gt;&lt;p&gt;Musk also said Neuralink&#x27;s Blindsight vision implant is ready for its first human recipient and is waiting only for approval from the Food and Drug Administration (FDA). The Tesla Model Y retook the lead as Europe&#x27;s best-selling car of 2026, and Germany approved Tesla&#x27;s driver-assistance system. A new report on the AI agents working inside Anthropic drew a short forecast from Musk: &quot;2027 will be super weird.&quot;&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Tuesday, December 22, 2026: Starship catches its booster, and SpaceX shares reach millions of children</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-22/"/>
