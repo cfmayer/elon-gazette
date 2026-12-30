@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-29T09:17:50-05:00</updated>
+  <updated>2026-12-30T08:55:34-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Wednesday, December 30, 2026: Musk calls for Moon Internet service</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-30/"/>
+    <link rel="enclosure" type="application/pdf" length="542886" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-30/elon-gazette-2026-12-30.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2026-12-30/</id>
+    <published>2026-12-30T08:00:00-05:00</published>
+    <updated>2026-12-30T08:55:34-05:00</updated>
+    <summary type="html">&lt;p&gt;Elon Musk said Tuesday that future cities on the Moon will need communications and positioning services, as SpaceX publicly introduced Lunarlink, its proposed satellite network for the Moon. He also welcomed Marques Brownlee&#x27;s delivery of a Tesla Cybercab, one of the first privately owned models.&lt;/p&gt;&lt;p&gt;Early Wednesday, Musk argued that his companies should not divide researchers from engineers. A House committee announced that Musk and four other technology executives will testify at an AI hearing on Feb. 9.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Tuesday, December 29, 2026: Musk urges families to claim accounts before Wednesday&#x27;s deposits</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-29/"/>
