@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/elon-gazette/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/"/>
   <id>https://cfmayer.github.io/elon-gazette/</id>
-  <updated>2026-12-31T09:09:01-05:00</updated>
+  <updated>2027-01-01T09:16:13-05:00</updated>
   <author><name>The Elon Gazette</name></author>
   <icon>https://cfmayer.github.io/elon-gazette/apple-touch-icon.png</icon>
   <rights>The Elon Gazette is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Friday, January 1, 2027: Musk describes the next Grok as Tesla unveils Optimus Gen 3</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2027-01-01/"/>
+    <link rel="enclosure" type="application/pdf" length="599399" href="https://cfmayer.github.io/elon-gazette/issues/2027-01-01/elon-gazette-2027-01-01.pdf"/>
+    <id>https://cfmayer.github.io/elon-gazette/issues/2027-01-01/</id>
+    <published>2027-01-01T08:00:00-05:00</published>
+    <updated>2027-01-01T09:16:13-05:00</updated>
+    <summary type="html">&lt;p&gt;Elon Musk &lt;a href=&quot;https://x.com/elonmusk/status/2138747821062861268&quot;&gt;said Thursday&lt;/a&gt; that a model with 3.6 trillion parameters was 35% through training, hours after SpaceX officially introduced Grok 5 in beta. He also said a Grok 5 version with a one-million-token context window would be released within a few days.&lt;/p&gt;&lt;p&gt;Tesla &lt;a href=&quot;https://x.com/Tesla/status/2138675713834365309&quot;&gt;showed&lt;/a&gt; its third-generation Optimus robot performing tasks that the company said were fully autonomous. SpaceX &lt;a href=&quot;https://x.com/SpaceX/status/2138757863585546620&quot;&gt;reported&lt;/a&gt; 136 Falcon missions and five Starship flights in 2026.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Thursday, December 31, 2026: Musk opens Grok 5 beta, explains Anthropic dispute</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/elon-gazette/issues/2026-12-31/"/>
